@@ -1,1 +1,1 @@
-print("Sham ki bandi hai")
+print("Shyam coding sikhenge")
