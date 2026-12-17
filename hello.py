@@ -1,2 +1,2 @@
 print("hello world")
-print("Shyam chutiya")
+print("Shyam gentleman")
