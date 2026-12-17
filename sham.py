@@ -1,1 +1,1 @@
-print("Sham ki bandi hai")
+print("Sham ka beta pande hai")
